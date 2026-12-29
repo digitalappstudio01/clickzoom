@@ -1,0 +1,73 @@
+/* Colours from the app's Theme.swift, so the pages look like ClickZoom. */
+:root {
+  --desk: #dce3e2;
+  --page: #f6f8f8;
+  --ink: #14201f;
+  --ink-soft: #4c5f5e;
+  --ink-faint: #74878a;
+  --accent: #d9441c;
+  --line: rgba(20, 32, 31, 0.12);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --desk: #0c1316;
+    --page: #121b1e;
+    --ink: #edf3f2;
+    --ink-soft: #9db0b3;
+    --ink-faint: #6d8085;
+    --accent: #ff6f4b;
+    --line: rgba(237, 243, 242, 0.12);
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--desk);
+  color: var(--ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+main {
+  max-width: 760px;
+  margin: 40px auto;
+  padding: 40px 44px 48px;
+  background: var(--page);
+  border-radius: 24px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+nav { margin-bottom: 28px; font-size: 15px; }
+nav a { margin-right: 18px; }
+
+h1 { font-size: 34px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.02em; }
+h2 { font-size: 21px; margin: 34px 0 8px; letter-spacing: -0.01em; }
+p, li { color: var(--ink-soft); }
+strong { color: var(--ink); }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+
+a { color: var(--accent); text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+
+.updated { color: var(--ink-faint); font-size: 15px; margin: 0 0 24px; }
+.lead { font-size: 19px; color: var(--ink); }
+
+.links { list-style: none; padding: 0; }
+.links li { margin: 10px 0; font-size: 19px; }
+
+footer {
+  margin-top: 40px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-faint);
+  font-size: 14px;
+}
+
+@media (max-width: 640px) {
+  main { margin: 0; border-radius: 0; padding: 28px 22px 36px; }
+  h1 { font-size: 28px; }
+}
