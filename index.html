@@ -3,19 +3,79 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ClickZoom</title>
-  <meta name="description" content="ClickZoom records your Mac screen and zooms in on your clicks for you.">
+  <title>ClickZoom – screen recordings that zoom in on your clicks</title>
+  <meta name="description" content="ClickZoom records your Mac screen, follows your clicks and zooms in for you. Your recordings stay on your Mac.">
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<main>
-  <h1>ClickZoom</h1>
-  <p class="lead">Record once. It’s already edited. ClickZoom records your Mac screen, follows your clicks and zooms in for you. Your recordings stay on your Mac.</p>
-  <ul class="links">
-    <li><a href="privacy/">Privacy Policy</a></li>
-    <li><a href="terms/">Terms of Use</a></li>
-  </ul>
-  <footer>Questions? Write to <a href="mailto:zeebrothpk@icloud.com">zeebrothpk@icloud.com</a>.</footer>
-</main>
+<body class="home">
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="40" height="40">ClickZoom</a>
+    <nav aria-label="Legal"><a href="privacy/">Privacy</a><a href="terms/">Terms</a></nav>
+  </header>
+
+  <main>
+    <section class="deck" aria-labelledby="pitch">
+      <div>
+        <h1 id="pitch">Record once.<br>It’s already edited.</h1>
+        <p class="lead">ClickZoom records your Mac screen, follows your clicks and zooms in for you. Your recordings stay on your Mac.</p>
+      </div>
+
+      <div class="demo" role="img" aria-label="A pointer clicks a button and the picture zooms in on it">
+        <div class="scene">
+          <div class="window">
+            <div class="sidebar"><i></i><i></i><i></i><i></i></div>
+            <div class="page"><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="target"></div>
+          <div class="ring"></div>
+          <svg class="pointer" viewBox="0 0 24 32" aria-hidden="true">
+            <path d="M2 2 L2 26 L8 20.5 L12.2 30 L16.6 28 L12.5 18.8 L20.5 18.8 Z" fill="#111" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" aria-labelledby="features">
+      <h2 id="features">What ClickZoom does</h2>
+      <div class="grid">
+        <div>
+          <h3>Zooms in on your clicks</h3>
+          <p>Record the way you normally work. ClickZoom zooms in where you click, glides back out and smooths your cursor.</p>
+        </div>
+        <div>
+          <h3>Screen, window or area</h3>
+          <p>Record your whole screen, one app or a part you draw. Add your voice, your Mac’s sound and your camera.</p>
+        </div>
+        <div>
+          <h3>Edit in minutes</h3>
+          <p>Cut and speed up parts, add text, arrows and boxes, hide private details and remove long pauses.</p>
+        </div>
+        <div>
+          <h3>Captions from your voice</h3>
+          <p>Captions are written on your Mac in many languages. Your voice is never uploaded.</p>
+        </div>
+        <div>
+          <h3>Ready for anywhere</h3>
+          <p>Wide, square or tall for reels. Export MP4, MOV or GIF, up to 4K.</p>
+        </div>
+        <div>
+          <h3>Stays on your Mac</h3>
+          <p>No account and no tracking. Read how in the <a href="privacy/">Privacy Policy</a>.</p>
+        </div>
+      </div>
+      <p class="free">Recording and editing are free, and so is your first export.</p>
+    </section>
+  </main>
+
+  <footer class="bottom">
+    <span>© 2026 ClickZoom</span>
+    <a href="privacy/">Privacy Policy</a>
+    <a href="terms/">Terms of Use</a>
+    <a href="mailto:zeebrothpk@icloud.com">zeebrothpk@icloud.com</a>
+  </footer>
+</div>
 </body>
 </html>
